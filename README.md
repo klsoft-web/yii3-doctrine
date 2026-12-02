@@ -4,11 +4,11 @@ The package provides an easy way to integrate the [Yii3 framework](https://yii3.
 
 See also:
 
-- [YII3-CACHE-DOCTRINE](https://github.com/klsoft-web/yii3-cache-doctrine) - The package provides the [PSR-16](https://www.php-fig.org/psr/psr-16/) cache using the [Doctrine ORM](https://www.doctrine-project.org/)
-- [YII3-RBAC-DOCTRINE](https://github.com/klsoft-web/yii3-rbac-doctrine) - The package provides [Yii RBAC](https://github.com/yiisoft/rbac) storage using the [Doctrine ORM](https://www.doctrine-project.org/)
-- [YII3-DATAREADER-DOCTRINE](https://github.com/klsoft-web/yii3-datareader-doctrine) - The package provides a [Yii3 data reader](https://github.com/yiisoft/data?tab=readme-ov-file#reading-data) that uses the [Doctrine ORM](https://www.doctrine-project.org/)
-- [YII3-DOCTRINE-APP](https://github.com/klsoft-web/yii3-doctrine-app)  - A [Yii3](https://yii3.yiiframework.com) web application template that supports the [Doctrine ORM](https://www.doctrine-project.org/) 
-- [Yii3 CMS](https://github.com/klsoft-web/yii3-cms) - A content management system based on the [Yii3 framework](https://yii3.yiiframework.com) and uses the [Doctrine ORM](https://www.doctrine-project.org/)
+- [YII3-CACHE-DOCTRINE](https://github.com/klsoft-web/yii3-cache-doctrine) - The package provides the [PSR-16](https://www.php-fig.org/psr/psr-16/) cache using the [Doctrine ORM](https://www.doctrine-project.org/).
+- [YII3-RBAC-DOCTRINE](https://github.com/klsoft-web/yii3-rbac-doctrine) - The package provides [Yii RBAC](https://github.com/yiisoft/rbac) storage using the [Doctrine ORM](https://www.doctrine-project.org/).
+- [YII3-DATAREADER-DOCTRINE](https://github.com/klsoft-web/yii3-datareader-doctrine) - The package provides a [Yii3 data reader](https://github.com/yiisoft/data?tab=readme-ov-file#reading-data) that uses the [Doctrine ORM](https://www.doctrine-project.org/).
+- [YII3-DOCTRINE-APP](https://github.com/klsoft-web/yii3-doctrine-app)  - A [Yii3](https://yii3.yiiframework.com) web application template that supports the [Doctrine ORM](https://www.doctrine-project.org/). 
+- [Yii CMS](https://github.com/klsoft-web/yii3-cms) - A content management system based on the [Yii3 framework](https://yii3.yiiframework.com) that uses the [Doctrine ORM](https://www.doctrine-project.org/). It can be customised using the [Composer](https://getcomposer.org/) package manage.
 
 ## Requirement
 

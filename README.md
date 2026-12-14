@@ -66,12 +66,20 @@ return [
         return new FilesystemAdapter(directory: $container->get(Aliases::class)->get('@runtime/cache/doctrine'));
     }, //One of the following adapters can be used instead: Psr16Adapter, RedisAdapter, MemcachedAdapter, DoctrineDbalAdapter, and so forth.
     Configuration::class => static function (ContainerInterface $container) use ($params) {
-        $config = ORMSetup::createAttributeMetadataConfig( // on PHP < 8.4, use ORMSetup::createAttributeMetadataConfiguration()
-            paths: $params['doctrine']['paths'],
-            isDevMode: $params['doctrine']['isDevMode'],
-            cache: $container->get(CacheItemPoolInterface::class));
-        $config->setAutoGenerateProxyClasses(ProxyFactory::AUTOGENERATE_FILE_NOT_EXISTS_OR_CHANGED);
-        $config->enableNativeLazyObjects(true);  // on PHP >= 8.4
+        $arguments = [
+            'paths' => $params['doctrine']['paths'],
+            'isDevMode' => $params['doctrine']['isDevMode'],
+            'cache' => $container->get(CacheItemPoolInterface::class),
+        ];
+
+        if (PHP_VERSION_ID >= 80400) {
+            $config = ORMSetup::createAttributeMetadataConfig(...$arguments);
+            $config->enableNativeLazyObjects(true);
+        } else {
+            $config = ORMSetup::createAttributeMetadataConfiguration(...$arguments);
+            $config->setAutoGenerateProxyClasses(ProxyFactory::AUTOGENERATE_FILE_NOT_EXISTS_OR_CHANGED);
+        }
+
         return $config;
     },
     EntityManagerInterface::class => static function (ContainerInterface $container) use ($params) {
